@@ -22,3 +22,6 @@ Currently all the content is added by me when I have time. Instead, players will
 Mutations, Drawbacks
 ### Session submits:
 Crisises (including directives and society missions), Generic Directive/Society mission sets, Minions, Cbay items
+
+## Twitch Integration
+Automated votes on the most entertaining high programmer. Highest votes get ACCESS, lowest votes get treason. Messages with donations go through to the GM (possibly for game inclusion).
