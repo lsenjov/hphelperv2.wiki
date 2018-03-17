@@ -25,3 +25,6 @@ Crisises (including directives and society missions), Generic Directive/Society 
 
 ## Twitch Integration
 Automated votes on the most entertaining high programmer. Highest votes get ACCESS, lowest votes get treason. Messages with donations go through to the GM (possibly for game inclusion).
+
+## Time reminders
+Minions take time to do things. On the GM side, several easily accessible buttons start a timer that reminds the GM when they're done. If the player has added notes on what they're doing properly, should make it particularly easy for the GM to keep track of what and when things are happening.
